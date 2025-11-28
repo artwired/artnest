@@ -1,0 +1,16 @@
+.artwork-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+.artwork-card {
+  background: #f0f0f0;
+  padding: 1rem;
+  border-radius: 6px;
+  width: 200px;
+}
+.artwork-card img,
+.artwork-card video {
+  max-width: 100%;
+  margin-bottom: 0.5rem;
+}

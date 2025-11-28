@@ -1,0 +1,16 @@
+.hero-list {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.hero-card {
+  background: #f0f0f0;
+  padding: 0.5rem;
+  border-radius: 6px;
+  width: 200px;
+}
+.hero-card img,
+.hero-card video {
+  max-width: 100%;
+  margin-bottom: 0.5rem;
+}

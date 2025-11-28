@@ -1,0 +1,25 @@
+# Node modules
+node_modules/
+
+# Vite build output
+dist/
+
+# Local environment files (Firebase config, API keys)
+.env
+*.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# VS Code settings
+.vscode/
+
+# Mac/Linux temp files
+*.swp
+*.swo

@@ -1,0 +1,12 @@
+.dashboard {
+  display: flex;
+  gap: 1rem;
+}
+.card {
+  background: #e0f7fa;
+  padding: 1rem;
+  border-radius: 6px;
+  flex: 1;
+  text-align: center;
+  font-weight: bold;
+}

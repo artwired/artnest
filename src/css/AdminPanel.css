@@ -1,0 +1,16 @@
+.admin-panel {
+  padding: 2rem;
+}
+.type-tabs button {
+  margin-right: 0.5rem;
+  padding: 0.3rem 0.6rem;
+}
+.type-tabs .active {
+  font-weight: bold;
+}
+section {
+  margin-top: 2rem;
+  background: white;
+  padding: 1rem;
+  border-radius: 8px;
+}

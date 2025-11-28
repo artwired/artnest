@@ -1,0 +1,14 @@
+/* src/css/HeroMediaForm.css */
+.hero-form label {
+  display: block;
+  margin-bottom: 0.5rem;
+}
+.hero-form input,
+.hero-form textarea {
+  width: 100%;
+  margin-bottom: 1rem;
+  padding: 0.5rem;
+}
+button {
+  padding: 0.5rem 1rem;
+}
